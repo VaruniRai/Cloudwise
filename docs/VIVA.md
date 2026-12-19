@@ -1,0 +1,11 @@
+# Viva preparation
+- What is IaaS? VM infrastructure is provisioned, and the user manages the OS/application. PaaS manages runtime/servers. SaaS provides the complete software as subscription.
+- Public/private/hybrid/community? Shared provider, single organization, connected private/public environments, or a cloud shared by a common-interest group.
+- Why 70%? Keeps headroom; the formula divides traffic by 0.7 × instance request capacity, rounds up, and enforces minimum 1.
+- Why show SLA breaches? Scale-up requested this hour arrives next hour. PaaS adds one instance at a time. The available capacity line can fall below the needed line.
+- How is monthly cost calculated? Repeat 24-hour curve for 30 days. Reserved charges peak instances for 720h. Storage ₹2/GB-month and transfer ₹5/GB are separate line items.
+- How are scenarios persistent? User workload is posted to stateless API, validated, inserted into Supabase through its HTTPS REST interface. UUID is used for shareable link.
+- What does /health prove? The deployment returns configured roll number, problem number and deployed Git SHA. It is a liveness check, not proof every dependency is healthy.
+- Where are secrets? Vercel env vars only; examples list variable names. Browser never accesses Supabase directly.
+- What happens with 800 users? CDN and serverless compute distribute load; database writes and free quotas are likely bottlenecks; rate-limit/retry/pool/queue and scale appropriately.
+- Live change practice: modify targetUtilization in lib/config.js locally, run npm test and explain why baseline tests depend on the required 70%. Restore required value. Do not redeploy after deadline except when evaluator specifically instructs.
