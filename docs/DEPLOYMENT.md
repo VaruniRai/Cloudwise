@@ -1,7 +1,14 @@
 # Free cloud deployment checklist
 
-The project is prepared but not yet deployed. Complete these using your own accounts and college email wherever required. No card, paid plan, or trial credit needed. Do not redeploy after the deadline.
+CloudWise has been successfully deployed using Vercel and Supabase.
 
+Frontend URL: https://cloudwise-rho.vercel.app
+Backend URL: https://cloudwise-rho.vercel.app
+Backend Health: https://cloudwise-rho.vercel.app/health
+
+GitHub Repository: https://github.com/VaruniRai/Cloudwise
+
+Do not redeploy after the hackathon deadline.
 ## A. Set up Supabase
 1. Open https://supabase.com/dashboard and create a **Free** project.
 2. Open SQL Editor, paste the complete `docs/schema.sql` file and run it once.
@@ -10,7 +17,10 @@ The project is prepared but not yet deployed. Complete these using your own acco
 Official API guidance: https://supabase.com/docs/guides/api/creating-routes
 
 ## B. Create your own public GitHub repo
-1. Sign into https://github.com with the account you will use for the hackathon. Create a new public repository called cloudwise-hackathon.
+1. 1. Public GitHub repository already created:
+   https://github.com/VaruniRai/Cloudwise
+
+   The repository is public and contains the CloudWise project.
 2. Extract the project ZIP. Open a terminal in the CloudWise directory containing package.json. Update README name and roll number, review the code, run `npm test`.
 3. Use Git with your own real credentials. Example commands:
 ```sh
