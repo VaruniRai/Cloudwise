@@ -1,0 +1,40 @@
+CLOUD HACKATHON 2026 (25VA302) — SUBMISSION ENTRIES
+Problem 2: CloudWise
+Based on page 3 of the official problem PDF. Google Form requires sign-in; live field wording could not be checked.
+
+University roll number: [YOUR ACTUAL UNIVERSITY ROLL NUMBER]
+Full name: [YOUR FULL NAME]
+Section: CSE 3 [confirm it matches your section]
+Problem chosen: 2 CloudWise
+Deployed frontend URL: [YOUR ACTUAL VERCEL URL]
+Backend /health URL: [YOUR ACTUAL VERCEL URL]/health
+Public GitHub repository URL: [YOUR ACTUAL PUBLIC GITHUB REPOSITORY URL]
+Demo video link (2–3 minutes): [YOUR VIEWABLE GOOGLE DRIVE OR UNLISTED YOUTUBE URL]
+Architecture diagram: upload Architecture_Diagram.png
+
+Cloud services used for each layer:
+Frontend — HTML, CSS and JavaScript hosted on Vercel Hobby (PaaS / static CDN hosting).
+Backend — stateless Node.js REST API on Vercel Hobby serverless functions (PaaS/FaaS).
+Database — Supabase Free managed PostgreSQL (PaaS/DBaaS), saving scenario JSON and UUIDs through HTTPS PostgREST.
+Object storage — not required for Problem 2.
+Source control — public GitHub repository (SaaS). Application deployment model: public cloud. All rates in the app are fictional ABES rates.
+
+Test login for evaluators:
+No login required. Open the public app, calculate a workload, save and compare scenarios.
+
+AI tools used and what for:
+ChatGPT was used to generate the initial CloudWise codebase, cost algorithms, automated test cases, UI, architecture diagram, README and deployment/demo preparation. I have to review, understand, verify, customize as appropriate and deploy the project myself.
+
+Declaration:
+Only select the checkbox if the statement is true for your work and you have complied with the college's individual-work, deadline, and AI-use rules. Do not submit placeholders.
+
+BEFORE SUBMISSION:
+[ ] Replace name/roll in README and ROLL_NO on Vercel
+[ ] Supabase project/table configured and verified
+[ ] Public GitHub repo created from own account with genuine commits within allowed window
+[ ] Vercel live URL and /health checked; health commit matches repo
+[ ] Demo video 2–3 min uploaded with suitable access and live app shown
+[ ] Architecture diagram uploaded
+[ ] Free plans/no card verified
+[ ] AI use disclosed truthfully
+[ ] Finish before deadline; keep app live for 7 days
